@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>공간대관·행사 | 일산 해커팜</title>
+<meta name="description" content="일산 대화동의 작은 농장에서 모임과 행사를 준비해요. 공간 사진, 길드하우스 사례, 오시는 길과 문의 정보를 확인하세요.">
+<link rel="canonical" href="https://playworkgrow.club/space/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="해커팜">
+<meta property="og:title" content="공간대관·행사 | 해커팜의 작은 농장">
+<meta property="og:description" content="사람들이 둘러앉아 이야기 나누는 일산 농장. 공간과 행사를 함께 준비해요.">
+<meta property="og:image" content="https://playworkgrow.club/images/space/og-space.jpg">
+<meta property="og:image:alt" content="일산 해커팜의 온실 라운지와 공간대관 안내">
+<meta property="og:url" content="https://playworkgrow.club/space/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="공간대관·행사 | 해커팜의 작은 농장">
+<meta name="twitter:description" content="일산 대화동 농장에서 모임과 행사를 준비해요.">
+<meta name="twitter:image" content="https://playworkgrow.club/images/space/og-space.jpg">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="preload" as="image" href="../images/space/edu-lounge.webp">
+<style>
+  :root{--teal:#015e5c;--teal-deep:#014140;--mint:#eef6ef;--mint-strong:#dcefe0;--yellow:#f5e578;--coral:#a9432e;--text:#173535;--body:#4e5c54;--soft:#6e827a;--line:rgba(59,74,54,.16);--white:#ffffff;--band-dark:#062c2a}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:86px;-webkit-text-size-adjust:100%}
+  body{margin:0;background:#fff;color:var(--text);font-family:var(--font-sans);font-size:17px;line-height:1.8;word-break:keep-all;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  a:focus-visible{outline:3px solid var(--coral);outline-offset:4px}
+  .wrap{width:min(1180px,100%);margin:0 auto;padding:0 clamp(22px,4vw,48px)}
+  .topbar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+  .topbar-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:70px}
+  .brand{font-size:18px;font-weight:800;letter-spacing:.08em;color:var(--teal)}
+  .nav-links{display:flex;align-items:center;gap:clamp(12px,2.5vw,28px);font-size:14px;font-weight:800;white-space:nowrap}
+  .nav-links a:hover{text-decoration:underline;text-underline-offset:5px}
+  .hero{padding:clamp(26px,5vw,64px) 0 76px;background:var(--mint)}
+  .hero-grid{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(300px,.88fr);align-items:center;gap:clamp(28px,5vw,72px)}
+  .hero-photo{width:100%;height:clamp(300px,43vw,520px);object-fit:cover;border-radius:22px}
+  .eyebrow{margin:0;color:var(--teal);font-family:Georgia,serif;font-size:15px;font-weight:600;letter-spacing:.24em;text-transform:uppercase}
+  h1,h2,h3,p{margin-top:0}
+  h1{margin:18px 0 20px;font-family:Georgia,"AppleMyungjo",serif;font-size:clamp(40px,5.4vw,56px);font-weight:400;line-height:1.2;letter-spacing:-.035em}
+  .hero-copy{max-width:450px;margin:0;color:var(--body);font-size:18px}
+  .hero-note{display:inline-block;margin-top:26px;padding:8px 15px;border-radius:999px;background:var(--yellow);color:var(--teal);font-size:15px;font-weight:800}
+  .section{padding:clamp(68px,9vw,110px) 0}
+  .section.alt{background:var(--mint)}
+  .section-head{max-width:760px;margin:0 auto 38px;text-align:center}
+  .section-head h2{margin:14px 0 12px;font-family:Georgia,"AppleMyungjo",serif;font-size:clamp(34px,4.4vw,56px);font-weight:400;line-height:1.25}
+  .section-head p{margin:0;color:var(--body);font-size:18px}
+  .map-layout{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(260px,.7fr);align-items:start;gap:28px}
+  .map-figure{position:relative;margin:0;overflow:hidden;border-radius:22px;background:var(--moss-100)}
+  .map-image{width:100%;height:auto;aspect-ratio:1600/950;object-fit:cover}
+  .map-image-wrap{position:relative}
+  .map-legend{position:absolute;inset:0;pointer-events:none}
+  .map-pin{position:absolute;display:grid;width:40px;height:40px;place-items:center;padding:2px;border:2px solid var(--white);border-radius:50%;background:var(--teal);color:var(--white);font-size:0;font-weight:800;box-shadow:0 3px 12px var(--line);pointer-events:auto}
+  .map-pin::before{display:grid;width:24px;height:24px;place-items:center;border-radius:50%;background:var(--yellow);color:var(--teal);font-size:14px;content:attr(data-number)}
+  .pin-one{top:48%;left:49%}.pin-two{top:60%;left:39%}.pin-three{top:61%;left:62%}.pin-four{bottom:7%;left:50%}
+  .map-caption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;padding:13px 16px;color:var(--body);font-size:15px}
+  .map-caption a{color:var(--teal);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+  .place-list{display:grid;gap:12px}
+  .place-card{display:grid;grid-template-columns:54px 1fr;align-items:center;gap:14px;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--white)}
+  .place-number{display:grid;width:48px;height:48px;place-items:center;border-radius:50%;background:var(--mint-strong);color:var(--teal);font-size:20px;font-weight:800}
+  .place-copy{display:grid;gap:3px}
+  .place-copy strong{font-size:20px;line-height:1.45}
+  .place-copy span{color:var(--body);font-size:15px;line-height:1.65}
+  .gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+  .photo-card{overflow:hidden;border:1px solid var(--line);border-radius:16px;background:var(--white)}
+  .photo-card img{width:100%;height:220px;object-fit:cover}
+  .photo-card figcaption{padding:14px 16px 16px;color:var(--body);font-size:15px;line-height:1.65}
+  .photo-card figcaption strong{display:block;margin-bottom:4px;color:var(--text);font-size:17px}
+  .event-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);overflow:hidden;border-radius:22px;background:var(--white);box-shadow:0 16px 42px var(--line)}
+  .event-photos{display:grid;grid-template-columns:1.15fr .85fr;grid-template-rows:1fr 1fr;min-height:440px;gap:4px;background:var(--mint-strong)}
+  .event-photos img{width:100%;height:100%;min-height:0;object-fit:cover}
+  .event-photos img:first-child{grid-row:1/3}
+  .event-copy{display:flex;flex-direction:column;justify-content:center;padding:clamp(26px,5vw,60px)}
+  .event-date{display:inline-flex;align-self:flex-start;margin-bottom:16px;padding:7px 13px;border-radius:999px;background:var(--yellow);color:var(--teal);font-size:15px;font-weight:800}
+  .event-copy h3{margin:0 0 12px;font-family:Georgia,"AppleMyungjo",serif;font-size:clamp(24px,3vw,34px);font-weight:400;line-height:1.3}
+  .event-copy p{margin:0 0 16px;color:var(--body)}
+  .source-note{margin-top:10px!important;font-size:12px;line-height:1.6}
+  .support-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+  .support-card{padding:24px;border:1px solid var(--line);border-radius:16px;background:var(--white)}
+  .support-card .icon{display:grid;width:42px;height:42px;margin-bottom:18px;place-items:center;border-radius:50%;background:var(--mint-strong);color:var(--teal);font-size:20px;font-weight:800}
+  .support-card h3{margin:0 0 8px;font-size:20px}
+  .support-card p{margin:0;color:var(--body);font-size:15px;line-height:1.72}
+  .hackerfarm-link{display:inline-flex;align-items:center;gap:8px;margin-top:30px;color:var(--teal);font-size:17px;font-weight:800;text-decoration:underline;text-underline-offset:4px}
+  .route-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .route-card{padding:24px;border-radius:16px;background:var(--white);border:1px solid var(--line)}
+  .route-card h3{margin:0 0 8px;font-size:20px}
+  .route-card p{margin:0;color:var(--body);font-size:15px}
+  .route-card p+p{margin-top:9px}
+  .route-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+  .route-link,.contact-button{display:inline-flex;min-height:56px;align-items:center;justify-content:center;padding:12px 20px;border:1px solid var(--line);border-radius:999px;background:var(--white);color:var(--teal);font-family:inherit;font-size:15px;font-weight:800;text-align:center;cursor:pointer}
+  .route-link:hover,.contact-button:hover{background:var(--mint)}
+  .night-note{margin-top:18px;padding:15px 18px;border-left:4px solid var(--coral);border-radius:8px;background:var(--mint-strong);color:var(--text);font-size:15px}
+  .contact{background:var(--teal);color:var(--white)}
+  .contact .section-head .eyebrow{color:var(--yellow)}
+  .contact .section-head h2{color:var(--white)}
+  .contact .section-head p{color:var(--white)}
+  .contact-panel{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:clamp(22px,4vw,38px);border:1px solid var(--white);border-radius:22px}
+  .contact-panel p{margin:0;color:var(--white);font-size:15px}
+  .contact-panel .share-feedback{flex-basis:100%;font-size:15px}
+  .contact-panel strong{display:block;margin-bottom:4px;color:var(--white);font-size:24px}
+  .contact-actions{display:flex;flex-wrap:wrap;gap:10px}
+  .contact-button.primary{background:var(--yellow);border-color:var(--yellow);color:var(--teal)}
+  .footer{padding:28px 0 36px;background:var(--band-dark);color:var(--white);font-size:14px}
+  .footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 24px}
+  .footer a{text-decoration:underline;text-underline-offset:3px}
+  @media(max-width:900px){.hero-grid{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.event-card{grid-template-columns:1fr}.event-photos{min-height:350px}.map-layout{grid-template-columns:1fr}.place-list{grid-template-columns:1fr 1fr}}
+  @media(max-width:620px){.topbar-inner{align-items:flex-start;flex-direction:column;gap:0;padding-top:13px;padding-bottom:12px}.nav-links{width:100%;gap:18px;overflow-x:auto;padding:7px 0 3px;font-size:12px}.hero{padding:18px 0 52px}.hero-grid{grid-template-columns:1fr;gap:24px}.hero-photo{height:280px}.hero-copy{font-size:17px}.hero-note{margin-top:18px}.section{padding:68px 0}.section-head{margin-bottom:28px}.section-head p{font-size:17px}.map-pin{width:34px;height:34px}.pin-one{top:48%;left:48%}.pin-two{top:63%;left:34%}.pin-three{top:63%;left:63%}.pin-four{bottom:7%;left:50%}.map-caption{font-size:12px}.place-list{grid-template-columns:1fr}.gallery{grid-template-columns:1fr;gap:12px}.photo-card img{height:220px}.photo-card figcaption{padding:12px;font-size:15px}.photo-card figcaption strong{font-size:17px}.event-photos{min-height:280px}.event-copy{padding:24px}.support-grid,.route-grid{grid-template-columns:1fr}.support-card{padding:20px}.contact-panel{align-items:stretch;flex-direction:column}.contact-actions{display:grid;grid-template-columns:1fr}.route-link,.contact-button{width:100%}.footer-inner{flex-direction:column}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../" aria-label="해커팜 공간 페이지 홈으로">해커팜</a>
+    <nav class="nav-links" aria-label="페이지 메뉴">
+      <a href="#around">공간 둘러보기</a>
+      <a href="#story">행사 사례</a>
+      <a href="#support">해커팜 지원</a>
+      <a href="#directions">오시는 길</a>
+      <a href="#contact">문의</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <img class="hero-photo" src="../images/space/edu-lounge.webp" alt="온실 빛이 들어오는 라운지에 소파와 낮은 테이블이 놓여 있어요" width="1280" height="960" fetchpriority="high">
+      <div>
+        <p class="eyebrow">A SMALL FARM FOR GATHERING</p>
+        <h1>모여 앉아<br>이야기 나누는 곳</h1>
+        <p class="hero-copy">일산 대화동의 작은 농장에서, 우리다운 모임과 하루를 함께 준비해요. 공간을 둘러보고 편한 마음으로 문의해 주세요.</p>
+        <span class="hero-note">가격과 이용 조건은 문의 시 안내</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="around">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">A PLACE TO SPEND TIME</p>
+        <h2>공간 둘러보기</h2>
+        <p>항공 사진에 주요 공간을 표시했어요. 사진을 보며 어떤 모임을 열고 싶은지 상상해 보세요.</p>
+      </div>
+      <div class="map-layout">
+        <figure class="map-figure">
+          <div class="map-image-wrap">
+            <img class="map-image" src="../images/space/arrival-aerial.webp" alt="농장과 주변 농지, 길이 함께 보이는 항공 사진" width="1600" height="950" loading="lazy" decoding="async">
+            <div class="map-legend" aria-label="주요 공간 위치 표시">
+              <a class="map-pin pin-one" data-number="1" href="#place-1" aria-label="1번 온실 라운지 위치 보기">1</a>
+              <a class="map-pin pin-two" data-number="2" href="#place-2" aria-label="2번 텃밭과 야외 위치 보기">2</a>
+              <a class="map-pin pin-three" data-number="3" href="#place-3" aria-label="3번 바비큐 공간 위치 보기">3</a>
+              <a class="map-pin pin-four" data-number="4" href="#place-4" aria-label="4번 머무는 공간 위치 보기">4</a>
+            </div>
+          </div>
+          <figcaption class="map-caption"><span>항공 사진에 번호로 주요 공간을 표시했어요.</span><a href="https://map.naver.com/p/search/경기도%20고양시%20일산서구%20송포로118번길%20170-107" target="_blank" rel="noopener">네이버 지도에서 위치 보기 ↗</a></figcaption>
+        </figure>
+        <div class="place-list" aria-label="공간 사진 바로가기">
+          <a class="place-card" id="place-1" href="#gallery-1"><span class="place-number">1</span><span class="place-copy"><strong>온실 라운지</strong><span>둘러앉아 차와 이야기를 나눠요.</span></span></a>
+          <a class="place-card" id="place-2" href="#gallery-2"><span class="place-number">2</span><span class="place-copy"><strong>텃밭과 야외</strong><span>농장 풍경을 가까이에서 만나요.</span></span></a>
+          <a class="place-card" id="place-3" href="#gallery-3"><span class="place-number">3</span><span class="place-copy"><strong>바비큐 공간</strong><span>함께 먹고 쉬어가는 자리예요.</span></span></a>
+          <a class="place-card" id="place-4" href="#gallery-4"><span class="place-number">4</span><span class="place-copy"><strong>머무는 공간</strong><span>숙박 가능 여부와 구성은 문의 시 안내해요.</span></span></a>
+        </div>
+      </div>
+      <div class="gallery" style="margin-top:28px" aria-label="공간 사진">
+        <figure class="photo-card" id="gallery-1"><img src="../images/space/edu-lounge.webp" alt="소파와 테이블이 놓인 온실 라운지" width="1280" height="960" loading="lazy" decoding="async"><figcaption><strong>온실 라운지</strong>햇살을 받으며 둘러앉기 좋은 곳</figcaption></figure>
+        <figure class="photo-card" id="gallery-2"><img src="../images/space/farm-field.webp" alt="초록 작물이 자라고 있는 농장 텃밭" width="960" height="1280" loading="lazy" decoding="async"><figcaption><strong>텃밭과 야외</strong>계절 따라 달라지는 농장 풍경</figcaption></figure>
+        <figure class="photo-card" id="gallery-3"><img src="../images/space/farm-bbq.webp" alt="농장 바비큐 공간에 모여 식사를 준비하는 모습" width="1280" height="960" loading="lazy" decoding="async"><figcaption><strong>바비큐 공간</strong>함께 준비하고 나누는 한 끼</figcaption></figure>
+        <figure class="photo-card" id="gallery-4"><img src="../images/space/stay-room.webp" alt="침대와 이층 침대가 놓인 숙박 공간" width="1280" height="960" loading="lazy" decoding="async"><figcaption><strong>머무는 공간</strong>이용 가능 여부는 문의 시 안내</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">A GATHERING WE REMEMBER</p>
+        <h2>함께 만든 하루</h2>
+        <p>농장에 사람들이 모이면, 평소와 조금 다른 하루가 시작돼요.</p>
+      </div>
+      <article class="event-card">
+        <div class="event-photos" aria-label="행사 장소 사진">
+          <img src="../images/space/hkg-yard-arrival.webp" alt="온실 옆 행사 공간과 정원 길" width="1200" height="900" loading="lazy" decoding="async">
+          <img src="../images/space/hkg-garden-rows.webp" alt="햇살 아래 길게 이어진 농장 텃밭" width="675" height="1200" loading="lazy" decoding="async">
+          <img src="../images/space/hkg-field-path.webp" alt="나무와 밭 사이로 이어지는 농장 길" width="619" height="1100" loading="lazy" decoding="async">
+        </div>
+        <div class="event-copy">
+          <span class="event-date">2026년 12월 4일–6일</span>
+          <h3>2026 HKG 길드하우스</h3>
+          <p>미니 버닝맨 × 동물의 숲, 낭만 가득한 농장 라이프. 글램핑과 캠핑을 중심으로 함께 머물고 이야기를 나눈 시간이었어요.</p>
+          <p class="source-note">사진은 <a href="https://baejin.github.io/ihkg/" target="_blank" rel="noopener">iHKG 길드하우스 공간 안내</a>에 공유된 원본을 웹용으로 최적화했어요. 참여자 명단이나 개인 정보는 싣지 않았습니다.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="support">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">A LITTLE HELP FROM HACKERFARM</p>
+        <h2>해커팜이 도와드려요</h2>
+        <p>처음부터 완벽하게 정하지 않아도 괜찮아요. 어떤 만남을 생각하는지부터 편하게 나눠요.</p>
+      </div>
+      <div class="support-grid">
+        <article class="support-card"><span class="icon" aria-hidden="true">01</span><h3>모임에 맞는 공간</h3><p>날짜와 모임의 분위기를 듣고 어울리는 공간과 이용 방법을 함께 살펴봐요.</p></article>
+        <article class="support-card"><span class="icon" aria-hidden="true">02</span><h3>행사 준비 이야기</h3><p>함께할 활동과 준비할 일을 하나씩 정리해요. 가능한 내용은 확인 후 안내드려요.</p></article>
+        <article class="support-card"><span class="icon" aria-hidden="true">03</span><h3>농장에서 만나요</h3><p>대관료, 이용 가능 인원, 시설 조건과 일정은 문의 시 안내해 드려요.</p></article>
+      </div>
+      <a class="hackerfarm-link" href="https://hackerfarm.kr" target="_blank" rel="noopener">해커팜 이야기 더 보기 ↗</a>
+    </div>
+  </section>
+
+  <section class="section alt" id="directions">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">COME FIND US</p>
+        <h2>오시는 길</h2>
+        <p>경기도 고양시 일산서구 대화동, 농장으로 천천히 찾아오세요.</p>
+      </div>
+      <div class="route-grid">
+        <article class="route-card">
+          <h3>주소</h3>
+          <p><strong>도로명</strong> 경기도 고양시 일산서구 송포로118번길 170-107</p>
+          <p><strong>지번</strong> 경기도 고양시 일산서구 대화동 1667-4</p>
+          <div class="route-links"><a class="route-link" href="https://map.naver.com/p/search/경기도%20고양시%20일산서구%20송포로118번길%20170-107" target="_blank" rel="noopener">네이버 지도 ↗</a><a class="route-link" href="https://map.kakao.com/?q=경기도%20고양시%20일산서구%20송포로118번길%20170-107" target="_blank" rel="noopener">카카오맵 ↗</a></div>
+        </article>
+        <article class="route-card">
+          <h3>주차</h3>
+          <p>대화농업체험공원 주차장 또는 고양종합운동장 부설주차장을 이용해 주세요. 주차 후에는 걸어서 이동합니다.</p>
+          <div class="route-links"><a class="route-link" href="https://map.naver.com/p/search/대화농업체험공원%20주차장" target="_blank" rel="noopener">대화농업체험공원 ↗</a><a class="route-link" href="https://map.naver.com/p/search/고양종합운동장%20부설주차장" target="_blank" rel="noopener">고양종합운동장 ↗</a></div>
+        </article>
+      </div>
+      <p class="night-note"><strong>밤길 안내</strong> 농로에는 밤에 불빛이 없어요. 해가 진 뒤에는 길을 천천히 살펴 이동해 주세요.</p>
+      <p class="night-note"><strong>캠핑 안내</strong> 텐트 말뚝 금지. 농장에서는 텐트 말뚝을 박지 말아 주세요.</p>
+    </div>
+  </section>
+
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">LET’S TALK</p>
+        <h2>우리 모임 이야기를 들려주세요</h2>
+        <p>원하는 날짜와 모임의 분위기를 알려주시면 이용 가능한 내용을 안내드릴게요.</p>
+      </div>
+      <div class="contact-panel">
+        <p><strong>010-2295-7100</strong>대관료와 인원, 시설 이용 조건은 문의 시 안내합니다.</p>
+        <div class="contact-actions"><a class="contact-button primary" href="tel:+821022957100">전화로 문의하기</a><button class="contact-button" id="copy-page-link" type="button">카톡 공유용 주소 복사</button></div>
+        <p class="share-feedback" id="share-feedback" aria-live="polite">주소를 복사해 카카오톡에 붙여넣으면 공간 사진 미리보기가 보여요.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><span>일산 해커팜</span><span><a href="../">홈</a> · <a href="https://hackerfarm.kr" target="_blank" rel="noopener">해커팜</a></span></div></footer>
+<script>
+  document.getElementById("copy-page-link").addEventListener("click", async () => {
+    const feedback = document.getElementById("share-feedback");
+    try {
+      await navigator.clipboard.writeText("https://playworkgrow.club/space/");
+      feedback.textContent = "주소를 복사했어요. 카카오톡에 붙여넣어 공유해 주세요.";
+    } catch {
+      feedback.textContent = "주소를 직접 복사해 주세요: https://playworkgrow.club/space/";
+    }
+  });
+</script>
+</body>
+</html>
