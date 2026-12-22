@@ -99,6 +99,17 @@ test.describe("space action tracking", () => {
     expect(blocked).toHaveLength(1);
   });
 
+  test("direct index URL keeps the same restricted loader and action payload", async ({ page }) => {
+    const blocked = await prepare(page, "granted");
+    await page.goto("/space/index.html?private=do-not-send");
+    expect(blocked).toHaveLength(1);
+    expect((await commands(page)).filter((command) => command[0] === "event")).toEqual([]);
+    await clickTelWithoutOpeningPhone(page, "#space-tel-link");
+    expect((await commands(page)).filter((command) => command[0] === "event")).toEqual([
+      ["event", "space_tel_click", { page_path: "/space/" }],
+    ]);
+  });
+
   test("home telephone event does not emit a space event", async ({ page }) => {
     await prepare(page, "granted");
     await page.goto("/index.html");

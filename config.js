@@ -71,7 +71,7 @@ window.NOLIL_CONFIG = {
 // 각 페이지의 HTML은 건드릴 필요가 없습니다.
 (() => {
 	const CONSENT_KEY = "nolil_analytics_consent";
-	const isSpacePage = window.location.pathname === "/space/";
+	const isSpacePage = ["/space/", "/space/index.html"].includes(window.location.pathname);
 	const a = (window.NOLIL_CONFIG && window.NOLIL_CONFIG.analytics) || {};
 	const hasVisitorConsent = () => {
 		try {
@@ -155,7 +155,7 @@ window.NOLIL_CONFIG = {
 // visitorChat.enabled=false 로 바꾸면 config.js를 로드하는 페이지에서 즉시 꺼집니다.
 // (config.js 없는 페이지 — group.html 등 — 에는 위젯이 원래 안 뜹니다.)
 (() => {
-	if (window.location.pathname === "/space/") return;
+	if (["/space/", "/space/index.html"].includes(window.location.pathname)) return;
 	const chat = window.NOLIL_CONFIG && window.NOLIL_CONFIG.visitorChat;
 	if (!chat || !chat.enabled || !chat.scriptUrl) return;
 	if (document.getElementById("nolilVisitorChatLoader")) return;
