@@ -71,6 +71,7 @@ window.NOLIL_CONFIG = {
 // 각 페이지의 HTML은 건드릴 필요가 없습니다.
 (() => {
 	const CONSENT_KEY = "nolil_analytics_consent";
+	const isSpacePage = ["/space/", "/space/index.html"].includes(window.location.pathname);
 	const a = (window.NOLIL_CONFIG && window.NOLIL_CONFIG.analytics) || {};
 	const hasVisitorConsent = () => {
 		try {
@@ -104,14 +105,19 @@ window.NOLIL_CONFIG = {
 				window.dataLayer.push(arguments);
 			};
 			window.gtag("js", new Date());
-			window.gtag("config", a.ga4, { send_page_view: false });
-			window.gtag("event", "page_view", {
-				page_path: window.location.pathname,
-				page_location: window.location.origin + window.location.pathname,
-			});
+			window.gtag("config", a.ga4, isSpacePage
+				? { send_page_view: false, page_location: "https://playworkgrow.club/space/", page_referrer: "" }
+				: { send_page_view: false });
+			if (!isSpacePage) {
+				window.gtag("event", "page_view", {
+					page_path: window.location.pathname,
+					page_location: window.location.origin + window.location.pathname,
+				});
+			}
 		}
 
-		if (a.clarity) {
+		// Clarity also captures page and referrer URLs, so it is not loaded on /space/.
+		if (a.clarity && !isSpacePage) {
 			window.clarity = window.clarity || function () {
 				(window.clarity.q = window.clarity.q || []).push(arguments);
 			};
@@ -149,6 +155,7 @@ window.NOLIL_CONFIG = {
 // visitorChat.enabled=false 로 바꾸면 config.js를 로드하는 페이지에서 즉시 꺼집니다.
 // (config.js 없는 페이지 — group.html 등 — 에는 위젯이 원래 안 뜹니다.)
 (() => {
+	if (["/space/", "/space/index.html"].includes(window.location.pathname)) return;
 	const chat = window.NOLIL_CONFIG && window.NOLIL_CONFIG.visitorChat;
 	if (!chat || !chat.enabled || !chat.scriptUrl) return;
 	if (document.getElementById("nolilVisitorChatLoader")) return;
