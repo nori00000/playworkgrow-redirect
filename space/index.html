@@ -245,19 +245,27 @@
       </div>
       <div class="contact-panel">
         <p><strong>010-2295-7100</strong>대관료와 인원, 시설 이용 조건은 문의 시 안내합니다.</p>
-        <div class="contact-actions"><a class="contact-button primary" href="tel:+821022957100">전화로 문의하기</a><button class="contact-button" id="copy-page-link" type="button">카톡 공유용 주소 복사</button></div>
+        <div class="contact-actions"><a class="contact-button primary" id="space-tel-link" href="tel:+821022957100">전화로 문의하기</a><button class="contact-button" id="copy-page-link" type="button">카톡 공유용 주소 복사</button></div>
         <p class="share-feedback" id="share-feedback" aria-live="polite">주소를 복사해 카카오톡에 붙여넣으면 공간 사진 미리보기가 보여요.</p>
       </div>
     </div>
   </section>
 </main>
 <footer class="footer"><div class="wrap footer-inner"><span>일산 해커팜</span><span><a href="../">홈</a> · <a href="https://hackerfarm.kr" target="_blank" rel="noopener">해커팜</a></span></div></footer>
+<script src="../config.js"></script>
 <script>
+  const spaceEvents = new Set(["space_tel_click", "space_link_copy_success"]);
+  const trackSpaceAction = (eventName) => {
+    if (!spaceEvents.has(eventName) || !window.NOLIL_ANALYTICS?.isEnabled()) return;
+    if (typeof window.gtag === "function") window.gtag("event", eventName, { page_path: "/space/" });
+  };
+  document.getElementById("space-tel-link").addEventListener("click", () => trackSpaceAction("space_tel_click"));
   document.getElementById("copy-page-link").addEventListener("click", async () => {
     const feedback = document.getElementById("share-feedback");
     try {
       await navigator.clipboard.writeText("https://playworkgrow.club/space/");
       feedback.textContent = "주소를 복사했어요. 카카오톡에 붙여넣어 공유해 주세요.";
+      trackSpaceAction("space_link_copy_success");
     } catch {
       feedback.textContent = "주소를 직접 복사해 주세요: https://playworkgrow.club/space/";
     }
